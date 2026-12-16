@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="10" y="10" width="1180" height="780" fill="white" stroke="black" stroke-width="3"/>
+<text x="60" y="100" font-family="Arial, sans-serif" font-size="42" font-weight="bold">Morvex Group LLC</text>
+<text x="60" y="160" font-family="Arial, sans-serif" font-size="38" font-weight="bold">Verbal Consent Prompt Script</text>
+<text x="60" y="240" font-family="Arial, sans-serif" font-size="30">Spoken to every caller in our phone greeting and by staff</text>
+<text x="60" y="290" font-family="Arial, sans-serif" font-size="30">when a call is answered:</text>
+<text x="60" y="380" font-family="Arial, sans-serif" font-size="30">"Thanks for calling Morvex Group. If we miss your call,</text>
+<text x="60" y="430" font-family="Arial, sans-serif" font-size="30">we may text you back at the number you called from so</text>
+<text x="60" y="480" font-family="Arial, sans-serif" font-size="30">we can help you. Message and data rates may apply.</text>
+<text x="60" y="530" font-family="Arial, sans-serif" font-size="30">Reply STOP to opt out, HELP for help."</text>
+<text x="60" y="620" font-family="Arial, sans-serif" font-size="30">Callers who continue the conversation by text confirm</text>
+<text x="60" y="670" font-family="Arial, sans-serif" font-size="30">their consent. Reply STOP at any time to opt out.</text>
+</svg>
